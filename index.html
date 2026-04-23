@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ELEGO</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>ELEGO</h1>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#products">Shop</a>
+    <a href="#checkout">Checkout</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-image"></div>
+
+  <div class="hero-overlay">
+    <h2>ELEGO</h2>
+    <p>Minimal. Clean. Powerful.</p>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products" class="products">
+  <h2>Our Collection</h2>
+
+  <div class="grid" id="productGrid"></div>
+</section>
+
+<!-- CHECKOUT -->
+<section id="checkout" class="checkout">
+  <h2>Checkout</h2>
+
+  <form id="orderForm">
+    <input type="text" placeholder="Full Name" required>
+    <input type="text" placeholder="Phone Number" required>
+    <input type="text" placeholder="Wilaya (Algeria)" required>
+
+    <select required>
+      <option value="home">Home Delivery</option>
+      <option value="desk">Desk Pickup</option>
+    </select>
+
+    <p>Payment: Cash on Delivery (Algeria only)</p>
+
+    <button type="submit">Place Order</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 ELEGO</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
